@@ -184,12 +184,8 @@ def top_reasons(model, X_row: pd.DataFrame, top_k=8):
 
 
 def main():
-    if not MODEL_PATH.exists():
-        raise FileNotFoundError("Model not found. Run: python train.py")
 
     history_path = Path(HISTORY_RAW)
-    if not history_path.exists():
-        raise FileNotFoundError(f"History CSV not found: {HISTORY_RAW}")
 
     model = joblib.load(MODEL_PATH)
     history = pd.read_csv(history_path)
@@ -207,6 +203,7 @@ def main():
     out["prediction"] = np.where(preds == 1, "SUSPICIOUS", "NORMAL")
     out = out.sort_values("prob_suspicious", ascending=False).reset_index(drop=True)
 
+    # Print detailed report
     print(f"\nClassified {len(out)} auto-generated transactions with threshold of {THRESHOLD}")
     print(out[["user_id","category","merchant","amount","day_part","country","prediction","prob_suspicious"]].to_string(index=False))
 
