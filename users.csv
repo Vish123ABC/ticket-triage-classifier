@@ -1,0 +1,13 @@
+user_id,persona,typical_spend,notes
+1,Student,low,Small groceries/fast food/online; rare electronics
+2,Parent,medium,Higher groceries; pharmacy + regular gas
+3,Tech enthusiast,medium_high,Occasional electronics; online purchases
+4,Budgeter,low,Very consistent amounts; low variance
+5,Frequent traveler,medium,Occasional foreign transactions (not always suspicious)
+6,Foodie,medium,Restaurants frequent; medium variance
+7,Car commuter,medium,Gas frequent; steady pattern
+8,Online shopper,medium,Online frequent; occasional spikes
+9,Health focused,low_medium,Pharmacy + groceries; steady
+10,Entertainment,medium,Entertainment purchases; usually on weekends
+11,High spender,high,Higher amounts across categories
+12,Irregular spender,mixed,Higher variance; mixed categories

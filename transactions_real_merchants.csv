@@ -1,0 +1,241 @@
+date,user_id,category,merchant,amount,payment_type,day_part,country,is_suspicious
+2025-10-25,2,gas,Ultramar,68.23,debit,afternoon,CA,0
+2025-10-07,1,pharmacy,Rexall,44.05,credit,evening,CA,0
+2026-01-02,5,online,Canadian Tire Online,119.56,debit,morning,CA,0
+2026-01-18,6,groceries,Metro,93.84,credit,afternoon,CA,0
+2026-01-13,6,groceries,Farm Boy,91.38,credit,morning,CA,0
+2025-11-22,9,restaurant,Subway,71.74,credit,afternoon,CA,0
+2026-01-22,12,groceries,Independent Grocer,137.25,credit,afternoon,CA,0
+2025-12-26,5,online,Best Buy Online,131.91,credit,morning,US,0
+2025-10-10,1,groceries,Metro,74.92,debit,evening,CA,0
+2025-10-24,8,online,Hudson's Bay Online,119.53,debit,morning,CA,0
+2025-11-15,3,online,Walmart,153.6,debit,morning,CA,0
+2025-12-26,11,groceries,Sobeys,145.33,debit,evening,CA,0
+2026-01-23,6,online,Indigo,126.65,debit,evening,GB,0
+2025-11-18,9,pharmacy,Jean Coutu,37.12,credit,night,CA,0
+2026-01-22,6,restaurant,Mucho Burrito,56.66,credit,afternoon,CA,0
+2026-01-19,12,pharmacy,Guardian Pharmacy,59.4,debit,morning,CA,0
+2025-12-05,10,gas,Canadian Tire Gas+,87.99,debit,night,CA,0
+2025-10-16,1,entertainment,Vancouver Aquarium,72.98,debit,morning,CA,0
+2025-11-02,8,entertainment,Calaway Park,131.1,credit,morning,CA,0
+2025-10-06,7,restaurant,Subway,90.62,credit,morning,CA,0
+2025-10-08,7,online,Canadian Tire Online,136.27,debit,morning,CA,0
+2025-10-20,1,electronics,Apple Store,740.87,debit,night,US,1
+2026-01-24,12,pharmacy,Guardian Pharmacy,61.5,debit,morning,CA,0
+2025-10-31,2,restaurant,Pizza Pizza,58.75,credit,morning,CA,0
+2025-11-26,9,groceries,FreshCo,69.95,credit,morning,CA,0
+2025-10-31,8,groceries,Real Canadian Superstore,85.28,credit,afternoon,CA,0
+2025-10-11,1,restaurant,Pita Pit,41.7,credit,morning,CA,0
+2025-12-21,11,restaurant,Pizza Pizza,71.2,debit,afternoon,CA,0
+2026-01-26,12,groceries,Save-On-Foods,125.68,debit,morning,CA,0
+2025-11-03,8,groceries,Safeway,78.3,debit,evening,CA,0
+2026-01-05,5,entertainment,Calaway Park,106.17,credit,afternoon,FR,0
+2026-01-17,12,electronics,Staples Canada,581.87,credit,morning,CA,0
+2025-10-26,2,groceries,Real Canadian Superstore,75.27,credit,morning,CA,0
+2025-12-02,10,entertainment,Playdium,133.88,credit,evening,CA,0
+2025-10-19,1,online,Indigo,237.62,credit,night,FR,1
+2025-12-09,4,restaurant,Kelseys Original Roadhouse,18.52,debit,night,CA,0
+2025-12-12,10,entertainment,Vancouver Aquarium,121.14,credit,evening,CA,0
+2025-11-25,3,pharmacy,Jean Coutu,52.88,credit,morning,CA,0
+2025-12-19,4,electronics,Staples Canada,792.5,credit,evening,GB,1
+2025-11-25,9,pharmacy,Medicine Shoppe,46.03,debit,evening,CA,0
+2026-01-16,12,restaurant,St-Hubert,49.05,debit,morning,CA,0
+2026-01-21,6,restaurant,Pizza Pizza,61.44,credit,morning,CA,0
+2026-01-10,12,gas,Shell,46.57,credit,afternoon,CA,0
+2025-10-17,1,gas,Husky,38.64,credit,evening,CA,0
+2025-11-06,8,restaurant,Tim Hortons,48.28,credit,morning,FR,0
+2025-12-06,4,pharmacy,Medicine Shoppe,14.69,debit,evening,CA,0
+2025-11-15,9,restaurant,Swiss Chalet,57.88,credit,afternoon,CA,0
+2025-11-08,2,electronics,Best Buy Canada,1149.82,credit,night,FR,1
+2025-10-20,7,online,Canadian Tire Online,332.8,credit,evening,FR,1
+2025-11-30,4,groceries,Real Canadian Superstore,31.77,debit,afternoon,CA,0
+2025-12-24,11,gas,Esso,86.65,credit,morning,CA,0
+2025-12-06,10,entertainment,Playdium,111.45,debit,afternoon,CA,0
+2025-12-27,11,online,Amazon,172.69,debit,evening,CA,0
+2025-12-13,10,groceries,Food Basics,110.4,debit,evening,CA,0
+2026-01-13,12,pharmacy,Jean Coutu,68.17,debit,afternoon,CA,0
+2025-12-29,11,online,Costco,117.01,credit,evening,CA,0
+2026-01-24,6,restaurant,Swiss Chalet,69.2,credit,afternoon,CA,0
+2026-01-08,11,electronics,Best Buy Canada,1580.88,debit,night,CA,1
+2025-12-13,4,groceries,Independent Grocer,31.72,credit,morning,CA,0
+2025-10-17,7,gas,Esso,73.84,credit,afternoon,CA,0
+2026-01-04,5,gas,Esso,71.05,credit,afternoon,US,0
+2025-10-07,7,groceries,Independent Grocer,94.5,credit,morning,CA,0
+2025-10-01,7,restaurant,St-Hubert,67.68,credit,afternoon,CA,0
+2025-12-07,4,electronics,Visions Electronics,143.29,debit,morning,US,0
+2026-01-10,6,groceries,Save-On-Foods,112.61,debit,evening,CA,0
+2025-12-08,4,restaurant,The Keg,18.63,debit,morning,CA,0
+2026-01-17,6,groceries,FreshCo,97.58,debit,night,CA,0
+2025-12-24,5,electronics,Best Buy Canada,486.69,credit,afternoon,CA,0
+2026-01-26,6,entertainment,Landmark Cinemas,119.24,credit,afternoon,CA,0
+2025-12-14,10,pharmacy,Shoppers Drug Mart,49.1,credit,night,CA,0
+2025-11-27,9,groceries,No Frills,93.31,debit,morning,CA,0
+2026-01-20,6,online,Best Buy Online,121.25,debit,afternoon,CA,0
+2025-10-30,2,online,Hudson's Bay Online,137.81,credit,night,CA,0
+2025-10-05,7,gas,Ultramar,68.15,credit,afternoon,CA,0
+2025-12-15,4,online,IKEA Canada Online,36.67,credit,evening,CA,0
+2025-12-22,5,online,Best Buy Online,75.51,debit,evening,CA,0
+2025-10-06,1,entertainment,The Rec Room,77.78,debit,morning,CA,0
+2025-11-26,3,gas,Husky,69.22,credit,morning,US,0
+2025-11-14,9,groceries,Walmart Supercentre,89.8,debit,afternoon,CA,0
+2025-11-09,8,restaurant,Kelseys Original Roadhouse,187.15,debit,night,FR,1
+2026-01-06,5,restaurant,Mucho Burrito,70.34,credit,afternoon,CA,0
+2025-12-05,4,restaurant,Tim Hortons,21.12,credit,evening,CA,0
+2026-01-01,11,electronics,Staples Canada,678.52,debit,morning,CA,0
+2025-12-28,11,groceries,Independent Grocer,107.1,debit,evening,CA,0
+2025-10-23,8,restaurant,Swiss Chalet,66.04,debit,afternoon,CA,0
+2025-11-01,2,restaurant,St-Hubert,61.97,debit,afternoon,CA,0
+2025-10-13,1,restaurant,Kelseys Original Roadhouse,47.48,debit,evening,CA,0
+2025-11-05,2,groceries,FreshCo,81,credit,afternoon,CA,0
+2025-10-29,2,groceries,Save-On-Foods,79.54,debit,night,CA,0
+2025-11-12,3,restaurant,Swiss Chalet,58.86,credit,morning,CA,0
+2026-01-12,12,gas,Circle K Fuel,82.8,debit,morning,CA,0
+2025-10-29,8,restaurant,A&W Canada,55.44,debit,afternoon,CA,0
+2025-11-11,9,online,Indigo,124.32,debit,night,CA,0
+2025-11-21,3,online,Best Buy Online,174.79,debit,afternoon,CA,0
+2025-10-18,7,pharmacy,Pharmasave,66.17,credit,afternoon,CA,0
+2025-12-10,10,groceries,Metro,96.3,credit,evening,CA,0
+2025-12-16,4,entertainment,Playdium,35.33,credit,afternoon,CA,0
+2025-11-11,3,electronics,Apple Store,378.92,debit,afternoon,FR,0
+2025-11-12,9,pharmacy,Guardian Pharmacy,33.41,credit,evening,CA,0
+2025-10-27,8,groceries,Farm Boy,80.93,credit,evening,CA,0
+2025-12-18,4,electronics,The Source,880.98,debit,night,CA,1
+2025-10-22,8,restaurant,The Keg,59.11,credit,morning,CA,0
+2025-10-27,2,gas,Circle K Fuel,61.62,debit,evening,CA,0
+2026-01-20,12,entertainment,The Rec Room,262.58,debit,morning,CA,0
+2026-01-04,11,groceries,Metro,142.78,credit,afternoon,CA,0
+2026-01-27,12,online,Indigo,242.21,debit,night,US,1
+2025-10-13,7,gas,Shell,76.04,credit,morning,CA,0
+2025-10-01,1,online,Amazon,99.14,credit,morning,CA,0
+2025-10-03,1,groceries,Costco Wholesale,76.21,debit,evening,CA,0
+2025-12-17,4,gas,Esso,25.42,credit,evening,CA,0
+2025-11-16,3,electronics,Best Buy Canada,541.79,debit,evening,CA,0
+2026-01-09,6,entertainment,Calaway Park,117.8,credit,afternoon,CA,0
+2026-01-28,6,online,Hudson's Bay Online,269.35,credit,night,CA,1
+2025-10-25,8,restaurant,Subway,48.87,credit,afternoon,CA,0
+2025-11-23,9,pharmacy,Rexall,44.81,credit,night,CA,0
+2025-12-30,5,entertainment,Vancouver Aquarium,143.43,credit,morning,CA,0
+2025-12-25,5,groceries,Safeway,92.84,credit,afternoon,CA,0
+2025-11-17,9,groceries,Walmart Supercentre,87.47,credit,afternoon,CA,0
+2025-11-08,8,online,Best Buy Online,253.09,credit,night,CA,1
+2026-01-07,5,electronics,The Source,1038.24,credit,evening,CA,1
+2025-11-06,2,pharmacy,Guardian Pharmacy,55.45,debit,morning,CA,0
+2025-10-21,8,online,Sport Chek Online,109.4,credit,morning,CA,0
+2025-12-01,4,restaurant,Tim Hortons,21.06,debit,evening,CA,0
+2025-10-23,2,online,Walmart,160.49,debit,afternoon,CA,0
+2026-01-27,6,online,IKEA Canada Online,286.79,credit,night,CA,1
+2025-11-05,8,online,Amazon,157.19,debit,morning,CA,0
+2025-12-16,10,gas,Husky,64.64,credit,evening,US,0
+2025-11-03,2,restaurant,Pizza Pizza,84.26,debit,morning,CA,0
+2025-10-12,1,online,Best Buy Online,83.37,debit,afternoon,CA,0
+2026-01-23,12,gas,Petro-Canada,91.16,debit,evening,CA,0
+2025-10-28,2,entertainment,Cineplex,118.06,debit,evening,US,0
+2025-10-28,8,groceries,Loblaws,104.89,debit,night,CA,0
+2025-10-05,1,pharmacy,Shoppers Drug Mart,32.85,credit,afternoon,CA,0
+2025-10-03,7,gas,Shell,46.78,credit,evening,CA,0
+2025-11-02,2,online,Amazon,117.48,debit,morning,CA,0
+2025-10-19,7,electronics,Memory Express,1294.07,debit,afternoon,CA,1
+2025-11-20,9,online,Sport Chek Online,115.68,debit,evening,CA,0
+2025-12-02,4,groceries,FreshCo,28.41,credit,evening,US,0
+2025-10-16,7,restaurant,Harvey's,50.42,debit,afternoon,CA,0
+2025-10-09,7,online,Walmart,129.28,credit,night,CA,0
+2026-01-05,11,entertainment,Toronto Zoo,126.15,credit,evening,CA,0
+2025-11-30,10,gas,Husky,80.01,credit,morning,CA,0
+2025-12-10,4,online,Indigo,40.01,credit,night,CA,0
+2025-12-03,10,restaurant,Mucho Burrito,69.29,credit,morning,CA,0
+2025-12-04,4,groceries,IGA,30.51,credit,morning,CA,0
+2025-11-14,3,entertainment,Calaway Park,149.16,credit,morning,CA,0
+2025-11-04,8,online,Costco,134.73,credit,afternoon,CA,0
+2025-11-10,3,entertainment,Landmark Cinemas,137.86,debit,afternoon,CA,0
+2025-10-04,7,restaurant,Subway,64.72,debit,afternoon,CA,0
+2025-10-24,2,online,Walmart,125.3,debit,morning,CA,0
+2025-11-28,9,online,Best Buy Online,234.17,debit,evening,DE,1
+2025-12-17,10,groceries,Loblaws,139.93,credit,morning,US,0
+2025-12-21,5,pharmacy,Shoppers Drug Mart,61.27,debit,morning,CA,0
+2025-11-09,2,electronics,Apple Store,1310.85,credit,afternoon,CA,1
+2025-12-20,11,groceries,Farm Boy,149.74,credit,night,CA,0
+2025-11-17,3,groceries,Loblaws,106.72,debit,afternoon,CA,0
+2026-01-03,5,pharmacy,Guardian Pharmacy,56.18,credit,afternoon,CA,0
+2025-12-01,10,entertainment,Playdium,100.77,debit,morning,US,0
+2025-11-13,3,pharmacy,Rexall,58.12,credit,morning,CA,0
+2025-10-26,8,restaurant,Mucho Burrito,65.71,credit,afternoon,CA,0
+2026-01-15,12,pharmacy,Shoppers Drug Mart,30.19,debit,night,CA,0
+2025-10-04,1,restaurant,Pita Pit,57.97,credit,evening,CA,0
+2026-01-14,6,entertainment,Calaway Park,88.84,debit,night,CA,0
+2025-11-23,3,groceries,Metro,80.5,debit,evening,CA,0
+2025-10-14,7,entertainment,Vancouver Aquarium,99.12,debit,evening,CA,0
+2026-01-06,11,entertainment,Canada's Wonderland,161.9,debit,afternoon,CA,0
+2025-12-04,10,restaurant,Kelseys Original Roadhouse,73.55,credit,morning,CA,0
+2026-01-11,12,gas,Husky,78.48,credit,night,CA,0
+2025-11-19,3,pharmacy,Jean Coutu,49.86,credit,afternoon,CA,0
+2025-11-13,9,restaurant,Swiss Chalet,43.58,credit,evening,CA,0
+2025-12-20,5,gas,Esso,67.11,credit,evening,FR,0
+2025-11-04,2,gas,Shell,67.35,debit,evening,CA,0
+2025-10-08,1,gas,Pioneer,53.78,debit,afternoon,CA,0
+2025-11-21,9,pharmacy,Jean Coutu,36.89,debit,afternoon,GB,0
+2026-01-19,6,groceries,Loblaws,75.42,debit,evening,CA,0
+2025-12-31,5,online,Walmart,119.22,credit,afternoon,CA,0
+2025-12-23,5,groceries,Costco Wholesale,110.32,debit,morning,CA,0
+2026-01-02,11,electronics,Best Buy Canada,470.41,debit,afternoon,CA,0
+2026-01-07,11,electronics,Memory Express,1940.08,credit,night,GB,1
+2025-12-29,5,online,Sport Chek Online,137.43,credit,evening,CA,0
+2025-10-09,1,online,IKEA Canada Online,83.31,debit,evening,CA,0
+2025-10-14,1,online,Costco,59.66,debit,evening,CA,0
+2025-11-29,3,online,Canadian Tire Online,274.83,debit,night,CA,1
+2025-12-25,11,online,IKEA Canada Online,203.07,debit,afternoon,CA,0
+2025-10-12,7,groceries,Walmart Supercentre,109.23,debit,evening,CA,0
+2025-10-18,1,groceries,Giant Tiger,72.11,credit,morning,CA,0
+2025-11-16,9,groceries,Loblaws,86.2,credit,morning,CA,0
+2025-12-12,4,restaurant,Swiss Chalet,19.86,credit,afternoon,FR,0
+2026-01-18,12,restaurant,Mucho Burrito,78.77,debit,afternoon,CA,0
+2025-10-15,7,groceries,Farm Boy,119.38,debit,morning,CA,0
+2025-12-15,10,restaurant,Swiss Chalet,80.12,credit,morning,CA,0
+2026-01-09,12,pharmacy,Rexall,52.35,debit,afternoon,US,0
+2025-12-03,4,restaurant,St-Hubert,19.58,debit,night,CA,0
+2025-11-24,3,entertainment,Canada's Wonderland,140.32,debit,morning,US,0
+2026-01-16,6,gas,Esso,70.32,credit,evening,CA,0
+2025-11-20,3,restaurant,McDonald's Canada,69.24,debit,morning,CA,0
+2025-12-18,10,electronics,Best Buy Canada,1039.46,debit,night,US,1
+2025-11-24,9,electronics,Visions Electronics,330.23,debit,afternoon,CA,0
+2025-12-19,10,online,Best Buy Online,306.15,credit,night,US,1
+2025-12-09,10,restaurant,Pita Pit,56.52,debit,afternoon,CA,0
+2026-01-25,12,online,Sport Chek Online,123.59,credit,morning,CA,0
+2025-12-31,11,electronics,Best Buy Canada,770.09,debit,morning,CA,0
+2025-11-19,9,entertainment,The Rec Room,102.26,debit,evening,CA,0
+2025-11-28,3,restaurant,Pizza Pizza,199.37,debit,evening,GB,1
+2025-11-18,3,online,Walmart,114.13,credit,night,CA,0
+2025-12-28,5,groceries,Giant Tiger,94.07,credit,evening,DE,0
+2025-10-22,2,groceries,IGA,75.47,credit,morning,CA,0
+2025-11-27,3,groceries,Save-On-Foods,123.1,credit,morning,CA,0
+2025-12-23,11,electronics,The Source,716.78,credit,morning,CA,0
+2025-11-10,9,pharmacy,Pharmasave,43.38,credit,night,CA,0
+2026-01-21,12,pharmacy,Guardian Pharmacy,60.26,debit,evening,FR,0
+2025-12-07,10,pharmacy,Rexall,43.09,credit,evening,CA,0
+2025-12-11,10,groceries,Real Canadian Superstore,102.82,credit,evening,CA,0
+2025-10-10,7,restaurant,McDonald's Canada,52.85,debit,afternoon,CA,0
+2025-11-07,2,pharmacy,Guardian Pharmacy,39.43,debit,morning,CA,0
+2025-11-07,8,online,Costco,133.84,debit,afternoon,CA,0
+2026-01-14,12,restaurant,Boston Pizza,89.83,credit,afternoon,CA,0
+2025-10-02,1,groceries,Food Basics,66.55,credit,morning,CA,0
+2025-11-22,3,groceries,Real Canadian Superstore,118.29,debit,evening,CA,0
+2025-10-30,8,entertainment,Cineplex,144.77,credit,afternoon,CA,0
+2025-10-11,7,groceries,Farm Boy,115.33,debit,afternoon,CA,0
+2025-11-01,8,electronics,Staples Canada,455.27,credit,evening,CA,0
+2026-01-12,6,electronics,Memory Express,454.84,credit,morning,CA,0
+2026-01-08,5,electronics,Visions Electronics,1291.06,credit,night,GB,1
+2026-01-25,6,gas,Petro-Canada,87.87,debit,evening,CA,0
+2025-12-27,5,online,Sport Chek Online,88.66,debit,afternoon,GB,0
+2025-12-22,11,entertainment,Toronto Zoo,119.71,debit,evening,CA,0
+2025-12-14,4,gas,Ultramar,23.77,debit,afternoon,CA,0
+2026-01-03,11,online,Best Buy Online,182.19,credit,afternoon,US,0
+2025-12-30,11,online,Hudson's Bay Online,158.26,debit,night,CA,0
+2025-10-02,7,groceries,Loblaws,96.34,credit,afternoon,CA,0
+2026-01-28,12,online,Canadian Tire Online,411.39,credit,night,FR,1
+2025-10-21,2,online,Walmart,111.11,credit,evening,CA,0
+2025-12-08,10,pharmacy,Jean Coutu,42.03,debit,night,CA,0
+2025-12-11,4,entertainment,Cineplex,37.39,credit,morning,CA,0
+2026-01-15,6,groceries,Giant Tiger,102.12,debit,morning,CA,0
+2025-10-15,1,groceries,No Frills,47.06,debit,evening,CA,0
+2026-01-01,5,groceries,Metro,84.89,debit,morning,CA,0
+2025-11-29,9,online,Canadian Tire Online,244.13,credit,night,CA,1
+2026-01-11,6,restaurant,McDonald's Canada,57.7,debit,afternoon,CA,0
